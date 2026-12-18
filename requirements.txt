@@ -1,0 +1,10 @@
+streamlit>=1.37
+pandas
+numpy
+plotly
+matplotlib
+openpyxl
+xlrd
+python-pptx
+reportlab
+requests
